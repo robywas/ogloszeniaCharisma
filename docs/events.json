@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T15:09:15.495Z",
+  "generatedAt": "2026-12-05T23:47:08.472Z",
   "timezone": "Europe/Warsaw",
   "daysAhead": 8,
-  "windowStart": "2026-12-04T23:00:00.000Z",
-  "windowEnd": "2026-12-12T23:00:00.000Z",
+  "windowStart": "2026-12-05T23:00:00.000Z",
+  "windowEnd": "2026-12-13T23:00:00.000Z",
   "title": "Wydarzenia – Kościół Charisma",
   "dayLayout": "columns",
   "events": [
@@ -39,6 +39,17 @@
       "end": "2026-12-07T18:30:00.000Z",
       "dateLabel": "poniedziałek, 7 grudnia",
       "timeLabel": "18:30"
+    },
+    {
+      "uid": "6gojip336oo32bb368o38b9kcoojibb2chimab9g75h3co9jcoq36e9o6k@google.com-2026-12-08T17:00:00.000Z",
+      "title": "Studium Ewangelii Łukasza",
+      "location": "",
+      "description": "",
+      "allDay": false,
+      "start": "2026-12-08T17:00:00.000Z",
+      "end": "2026-12-08T19:00:00.000Z",
+      "dateLabel": "wtorek, 8 grudnia",
+      "timeLabel": "18:00"
     },
     {
       "uid": "68s3ad9n6pi64b9hc9imab9kchh3eb9oclgmcbb264s36pb56gp3geb5c8@google.com-2026-12-08T17:30:00.000Z",
@@ -83,6 +94,28 @@
       "end": "2026-12-12T19:00:00.000Z",
       "dateLabel": "sobota, 12 grudnia",
       "timeLabel": "17:15"
+    },
+    {
+      "uid": "2213phaibj18aeb13gqjovgnvk@google.com-2026-12-13T09:00:00.000Z",
+      "title": "Nabożeństwo",
+      "location": "",
+      "description": "",
+      "allDay": false,
+      "start": "2026-12-13T09:00:00.000Z",
+      "end": "2026-12-13T11:00:00.000Z",
+      "dateLabel": "niedziela, 13 grudnia",
+      "timeLabel": "10:00"
+    },
+    {
+      "uid": "69j68c1i6oq66b9l6sp6cb9kcksm2b9p6hj3ab9h64o30ohg75gm2dhl64@google.com-2026-12-13T12:00:00.000Z",
+      "title": "English Bible Study ",
+      "location": "",
+      "description": "",
+      "allDay": false,
+      "start": "2026-12-13T12:00:00.000Z",
+      "end": "2026-12-13T14:00:00.000Z",
+      "dateLabel": "niedziela, 13 grudnia",
+      "timeLabel": "13:00"
     }
   ]
 }
