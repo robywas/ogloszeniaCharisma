@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:39:15.633Z",
+  "generatedAt": "2026-12-06T15:10:04.721Z",
   "timezone": "Europe/Warsaw",
   "daysAhead": 8,
   "windowStart": "2026-12-05T23:00:00.000Z",
@@ -7,28 +7,6 @@
   "title": "Wydarzenia – Kościół Charisma",
   "dayLayout": "columns",
   "events": [
-    {
-      "uid": "2213phaibj18aeb13gqjovgnvk@google.com-2026-12-06T09:00:00.000Z",
-      "title": "Nabożeństwo",
-      "location": "",
-      "description": "",
-      "allDay": false,
-      "start": "2026-12-06T09:00:00.000Z",
-      "end": "2026-12-06T11:00:00.000Z",
-      "dateLabel": "niedziela, 6 grudnia",
-      "timeLabel": "10:00"
-    },
-    {
-      "uid": "69j68c1i6oq66b9l6sp6cb9kcksm2b9p6hj3ab9h64o30ohg75gm2dhl64@google.com-2026-12-06T12:00:00.000Z",
-      "title": "English Bible Study ",
-      "location": "",
-      "description": "",
-      "allDay": false,
-      "start": "2026-12-06T12:00:00.000Z",
-      "end": "2026-12-06T14:00:00.000Z",
-      "dateLabel": "niedziela, 6 grudnia",
-      "timeLabel": "13:00"
-    },
     {
       "uid": "68rmaor260sm6b9h64r34b9k6co36bb16hij8b9iccr38dr16sq30c9p70@google.com-2026-12-07T17:30:00.000Z",
       "title": "List do Hebrajczyków",
@@ -72,6 +50,17 @@
       "end": "2026-12-09T19:00:00.000Z",
       "dateLabel": "środa, 9 grudnia",
       "timeLabel": "19:00"
+    },
+    {
+      "uid": "4q9nh0utnkcjp0r6paj7t01rgl@google.com-2026-12-10T17:00:00.000Z",
+      "title": "Spotkanie kobiet",
+      "location": "",
+      "description": "",
+      "allDay": false,
+      "start": "2026-12-10T17:00:00.000Z",
+      "end": "2026-12-10T18:00:00.000Z",
+      "dateLabel": "czwartek, 10 grudnia",
+      "timeLabel": "18:00"
     },
     {
       "uid": "17d89ocp127sf8l593g89ssogt_R20260605T160000@google.com-2026-12-11T17:00:00.000Z",
