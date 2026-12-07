@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T05:59:51.596Z",
+  "generatedAt": "2026-12-07T19:01:19.119Z",
   "timezone": "Europe/Warsaw",
   "daysAhead": 8,
   "windowStart": "2026-12-06T23:00:00.000Z",
@@ -7,17 +7,6 @@
   "title": "Wydarzenia – Kościół Charisma",
   "dayLayout": "columns",
   "events": [
-    {
-      "uid": "68rmaor260sm6b9h64r34b9k6co36bb16hij8b9iccr38dr16sq30c9p70@google.com-2026-12-07T17:30:00.000Z",
-      "title": "List do Hebrajczyków",
-      "location": "",
-      "description": "",
-      "allDay": false,
-      "start": "2026-12-07T17:30:00.000Z",
-      "end": "2026-12-07T18:30:00.000Z",
-      "dateLabel": "poniedziałek, 7 grudnia",
-      "timeLabel": "18:30"
-    },
     {
       "uid": "6gojip336oo32bb368o38b9kcoojibb2chimab9g75h3co9jcoq36e9o6k@google.com-2026-12-08T17:00:00.000Z",
       "title": "Studium Ewangelii Łukasza",
@@ -52,8 +41,8 @@
       "timeLabel": "19:00"
     },
     {
-      "uid": "75h34o9i60q32b9o64q66b9k74q3eb9o64oj8bb4cko38eb474q3gcj174@google.com-2026-12-10T17:00:00.000Z",
-      "title": " Spotkanie kobiet",
+      "uid": "4q9nh0utnkcjp0r6paj7t01rgl@google.com-2026-12-10T17:00:00.000Z",
+      "title": "Spotkanie kobiet",
       "location": "",
       "description": "",
       "allDay": false,
