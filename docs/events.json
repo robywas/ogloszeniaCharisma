@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:58:25.347Z",
+  "generatedAt": "2026-12-08T21:06:51.639Z",
   "timezone": "Europe/Warsaw",
   "daysAhead": 8,
   "windowStart": "2026-12-07T23:00:00.000Z",
@@ -7,28 +7,6 @@
   "title": "Wydarzenia – Kościół Charisma",
   "dayLayout": "columns",
   "events": [
-    {
-      "uid": "6gojip336oo32bb368o38b9kcoojibb2chimab9g75h3co9jcoq36e9o6k@google.com-2026-12-08T17:00:00.000Z",
-      "title": "Studium Ewangelii Łukasza",
-      "location": "",
-      "description": "",
-      "allDay": false,
-      "start": "2026-12-08T17:00:00.000Z",
-      "end": "2026-12-08T19:00:00.000Z",
-      "dateLabel": "wtorek, 8 grudnia",
-      "timeLabel": "18:00"
-    },
-    {
-      "uid": "68s3ad9n6pi64b9hc9imab9kchh3eb9oclgmcbb264s36pb56gp3geb5c8@google.com-2026-12-08T17:30:00.000Z",
-      "title": "Gniazdo",
-      "location": "male grupki - prowadzi Nadia Tkachuk",
-      "description": "",
-      "allDay": false,
-      "start": "2026-12-08T17:30:00.000Z",
-      "end": "2026-12-08T19:30:00.000Z",
-      "dateLabel": "wtorek, 8 grudnia",
-      "timeLabel": "18:30"
-    },
     {
       "uid": "7hbaqti8if4cvotqubc9uitani@google.com-2026-12-09T18:00:00.000Z",
       "title": "Wstawiennicze",
@@ -41,8 +19,8 @@
       "timeLabel": "19:00"
     },
     {
-      "uid": "75h34o9i60q32b9o64q66b9k74q3eb9o64oj8bb4cko38eb474q3gcj174@google.com-2026-12-10T17:00:00.000Z",
-      "title": " Spotkanie kobiet",
+      "uid": "4q9nh0utnkcjp0r6paj7t01rgl@google.com-2026-12-10T17:00:00.000Z",
+      "title": "Spotkanie kobiet",
       "location": "",
       "description": "",
       "allDay": false,
@@ -98,7 +76,7 @@
     {
       "uid": "68s3ad9n6pi64b9hc9imab9kchh3eb9oclgmcbb264s36pb56gp3geb5c8@google.com-2026-12-15T17:30:00.000Z",
       "title": "Gniazdo \nWigilijka",
-      "location": "",
+      "location": "Mateusz Majdan, Gosia Chęć",
       "description": "",
       "allDay": false,
       "start": "2026-12-15T17:30:00.000Z",
