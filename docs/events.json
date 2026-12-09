@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T21:06:51.639Z",
+  "generatedAt": "2026-12-09T09:26:07.807Z",
   "timezone": "Europe/Warsaw",
   "daysAhead": 8,
-  "windowStart": "2026-12-07T23:00:00.000Z",
-  "windowEnd": "2026-12-15T23:00:00.000Z",
+  "windowStart": "2026-12-08T23:00:00.000Z",
+  "windowEnd": "2026-12-16T23:00:00.000Z",
   "title": "Wydarzenia – Kościół Charisma",
   "dayLayout": "columns",
   "events": [
@@ -19,8 +19,8 @@
       "timeLabel": "19:00"
     },
     {
-      "uid": "4q9nh0utnkcjp0r6paj7t01rgl@google.com-2026-12-10T17:00:00.000Z",
-      "title": "Spotkanie kobiet",
+      "uid": "75h34o9i60q32b9o64q66b9k74q3eb9o64oj8bb4cko38eb474q3gcj174@google.com-2026-12-10T17:00:00.000Z",
+      "title": " Spotkanie kobiet",
       "location": "",
       "description": "",
       "allDay": false,
@@ -76,13 +76,24 @@
     {
       "uid": "68s3ad9n6pi64b9hc9imab9kchh3eb9oclgmcbb264s36pb56gp3geb5c8@google.com-2026-12-15T17:30:00.000Z",
       "title": "Gniazdo \nWigilijka",
-      "location": "Mateusz Majdan, Gosia Chęć",
+      "location": "",
       "description": "",
       "allDay": false,
       "start": "2026-12-15T17:30:00.000Z",
       "end": "2026-12-15T19:30:00.000Z",
       "dateLabel": "wtorek, 15 grudnia",
       "timeLabel": "18:30"
+    },
+    {
+      "uid": "7hbaqti8if4cvotqubc9uitani@google.com-2026-12-16T18:00:00.000Z",
+      "title": "Wstawiennicze",
+      "location": "",
+      "description": "",
+      "allDay": false,
+      "start": "2026-12-16T18:00:00.000Z",
+      "end": "2026-12-16T19:00:00.000Z",
+      "dateLabel": "środa, 16 grudnia",
+      "timeLabel": "19:00"
     }
   ]
 }
