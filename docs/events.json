@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T17:39:50.291Z",
+  "generatedAt": "2026-12-11T08:50:18.171Z",
   "timezone": "Europe/Warsaw",
   "daysAhead": 8,
-  "windowStart": "2026-12-09T23:00:00.000Z",
-  "windowEnd": "2026-12-17T23:00:00.000Z",
+  "windowStart": "2026-12-10T23:00:00.000Z",
+  "windowEnd": "2026-12-18T23:00:00.000Z",
   "title": "Wydarzenia – Kościół Charisma",
   "dayLayout": "columns",
   "events": [
@@ -83,6 +83,28 @@
       "end": "2026-12-17T19:00:00.000Z",
       "dateLabel": "czwartek, 17 grudnia",
       "timeLabel": "18:00"
+    },
+    {
+      "uid": "17d89ocp127sf8l593g89ssogt_R20260605T160000@google.com-2026-12-18T17:00:00.000Z",
+      "title": "Modlitwa kościoła",
+      "location": "",
+      "description": "",
+      "allDay": false,
+      "start": "2026-12-18T17:00:00.000Z",
+      "end": "2026-12-18T18:00:00.000Z",
+      "dateLabel": "piątek, 18 grudnia",
+      "timeLabel": "18:00"
+    },
+    {
+      "uid": "61ij8e1hc5gjeb9gc9h3eb9k74oj0b9pcorm8b9kccp6cdj4cgo36db574@google.com-2026-12-18T17:30:00.000Z",
+      "title": "Ewangelizacja Litewski ",
+      "location": "plac Litewski",
+      "description": "",
+      "allDay": false,
+      "start": "2026-12-18T17:30:00.000Z",
+      "end": "2026-12-18T19:30:00.000Z",
+      "dateLabel": "piątek, 18 grudnia",
+      "timeLabel": "18:30"
     }
   ]
 }
