@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T02:06:16.902Z",
+  "generatedAt": "2026-12-12T17:41:22.176Z",
   "timezone": "Europe/Warsaw",
   "daysAhead": 8,
   "windowStart": "2026-12-11T23:00:00.000Z",
@@ -7,17 +7,6 @@
   "title": "Wydarzenia – Kościół Charisma",
   "dayLayout": "columns",
   "events": [
-    {
-      "uid": "6dh36oj265ijeb9j60o68b9k69h30b9p65i32bb174o36c9j69j68e1j70@google.com-2026-12-12T16:15:00.000Z",
-      "title": "Charisma Youth - Spotkanie Wigilijne",
-      "location": "",
-      "description": "",
-      "allDay": false,
-      "start": "2026-12-12T16:15:00.000Z",
-      "end": "2026-12-12T19:00:00.000Z",
-      "dateLabel": "sobota, 12 grudnia",
-      "timeLabel": "17:15"
-    },
     {
       "uid": "2213phaibj18aeb13gqjovgnvk@google.com-2026-12-13T09:00:00.000Z",
       "title": "Nabożeństwo",
@@ -43,7 +32,7 @@
     {
       "uid": "68s3ad9n6pi64b9hc9imab9kchh3eb9oclgmcbb264s36pb56gp3geb5c8@google.com-2026-12-15T17:30:00.000Z",
       "title": "Gniazdo \nWigilijka",
-      "location": "",
+      "location": "Mateusz Majdan, Gosia Chęć",
       "description": "",
       "allDay": false,
       "start": "2026-12-15T17:30:00.000Z",
@@ -61,17 +50,6 @@
       "end": "2026-12-16T19:00:00.000Z",
       "dateLabel": "środa, 16 grudnia",
       "timeLabel": "19:00"
-    },
-    {
-      "uid": "c8r32d1gc9ijcbb6cdj3ib9k64s34b9p6kp38bb56tim2e1p74qm8dhm64@google.com-2026-12-17T17:00:00.000Z",
-      "title": "Fundamenty wzrostu",
-      "location": "",
-      "description": "",
-      "allDay": false,
-      "start": "2026-12-17T17:00:00.000Z",
-      "end": "2026-12-17T19:00:00.000Z",
-      "dateLabel": "czwartek, 17 grudnia",
-      "timeLabel": "18:00"
     },
     {
       "uid": "17d89ocp127sf8l593g89ssogt_R20260605T160000@google.com-2026-12-18T17:00:00.000Z",
