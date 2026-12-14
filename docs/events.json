@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:28:19.139Z",
+  "generatedAt": "2026-12-14T18:26:22.159Z",
   "timezone": "Europe/Warsaw",
   "daysAhead": 8,
   "windowStart": "2026-12-13T23:00:00.000Z",
@@ -7,17 +7,6 @@
   "title": "Wydarzenia – Kościół Charisma",
   "dayLayout": "columns",
   "events": [
-    {
-      "uid": "c4ojec32cco36b9o6cs6ab9k6gs66b9p61ij2bb264s3ad9i6kpmco9mc4@google.com-2026-12-14T17:30:00.000Z",
-      "title": "List do Hebrajczyków",
-      "location": "",
-      "description": "",
-      "allDay": false,
-      "start": "2026-12-14T17:30:00.000Z",
-      "end": "2026-12-14T18:30:00.000Z",
-      "dateLabel": "poniedziałek, 14 grudnia",
-      "timeLabel": "18:30"
-    },
     {
       "uid": "6pgj8d9nckpm8b9g6op68b9k6lhjabb164q36b9m75j3ac1n65gj6d9kc8@google.com-2026-12-15T17:00:00.000Z",
       "title": "Studium Ewangelii Łukasza",
