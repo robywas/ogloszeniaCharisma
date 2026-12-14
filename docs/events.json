@@ -1,23 +1,12 @@
 {
-  "generatedAt": "2026-12-13T07:17:02.726Z",
+  "generatedAt": "2026-12-14T00:28:19.139Z",
   "timezone": "Europe/Warsaw",
   "daysAhead": 8,
-  "windowStart": "2026-12-12T23:00:00.000Z",
-  "windowEnd": "2026-12-20T23:00:00.000Z",
+  "windowStart": "2026-12-13T23:00:00.000Z",
+  "windowEnd": "2026-12-21T23:00:00.000Z",
   "title": "Wydarzenia – Kościół Charisma",
   "dayLayout": "columns",
   "events": [
-    {
-      "uid": "2213phaibj18aeb13gqjovgnvk@google.com-2026-12-13T09:00:00.000Z",
-      "title": "Nabożeństwo",
-      "location": "",
-      "description": "",
-      "allDay": false,
-      "start": "2026-12-13T09:00:00.000Z",
-      "end": "2026-12-13T11:00:00.000Z",
-      "dateLabel": "niedziela, 13 grudnia",
-      "timeLabel": "10:00"
-    },
     {
       "uid": "c4ojec32cco36b9o6cs6ab9k6gs66b9p61ij2bb264s3ad9i6kpmco9mc4@google.com-2026-12-14T17:30:00.000Z",
       "title": "List do Hebrajczyków",
