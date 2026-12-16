@@ -1,34 +1,12 @@
 {
-  "generatedAt": "2026-12-15T15:13:56.987Z",
+  "generatedAt": "2026-12-16T08:20:56.221Z",
   "timezone": "Europe/Warsaw",
   "daysAhead": 8,
-  "windowStart": "2026-12-14T23:00:00.000Z",
-  "windowEnd": "2026-12-22T23:00:00.000Z",
+  "windowStart": "2026-12-15T23:00:00.000Z",
+  "windowEnd": "2026-12-23T23:00:00.000Z",
   "title": "Wydarzenia – Kościół Charisma",
   "dayLayout": "columns",
   "events": [
-    {
-      "uid": "6pgj8d9nckpm8b9g6op68b9k6lhjabb164q36b9m75j3ac1n65gj6d9kc8@google.com-2026-12-15T17:00:00.000Z",
-      "title": "Studium Ewangelii Łukasza",
-      "location": "",
-      "description": "",
-      "allDay": false,
-      "start": "2026-12-15T17:00:00.000Z",
-      "end": "2026-12-15T19:00:00.000Z",
-      "dateLabel": "wtorek, 15 grudnia",
-      "timeLabel": "18:00"
-    },
-    {
-      "uid": "68s3ad9n6pi64b9hc9imab9kchh3eb9oclgmcbb264s36pb56gp3geb5c8@google.com-2026-12-15T17:30:00.000Z",
-      "title": "Gniazdo \nWigilijka",
-      "location": "",
-      "description": "",
-      "allDay": false,
-      "start": "2026-12-15T17:30:00.000Z",
-      "end": "2026-12-15T19:30:00.000Z",
-      "dateLabel": "wtorek, 15 grudnia",
-      "timeLabel": "18:30"
-    },
     {
       "uid": "7hbaqti8if4cvotqubc9uitani@google.com-2026-12-16T18:00:00.000Z",
       "title": "Wstawiennicze",
@@ -72,6 +50,17 @@
       "end": "2026-12-20T11:00:00.000Z",
       "dateLabel": "niedziela, 20 grudnia",
       "timeLabel": "10:00"
+    },
+    {
+      "uid": "7hbaqti8if4cvotqubc9uitani@google.com-2026-12-23T18:00:00.000Z",
+      "title": "Wstawiennicze",
+      "location": "",
+      "description": "",
+      "allDay": false,
+      "start": "2026-12-23T18:00:00.000Z",
+      "end": "2026-12-23T19:00:00.000Z",
+      "dateLabel": "środa, 23 grudnia",
+      "timeLabel": "19:00"
     }
   ]
 }
