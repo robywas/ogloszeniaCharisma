@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:24:06.966Z",
+  "generatedAt": "2026-12-18T21:32:29.035Z",
   "timezone": "Europe/Warsaw",
   "daysAhead": 8,
   "windowStart": "2026-12-17T23:00:00.000Z",
@@ -7,17 +7,6 @@
   "title": "Wydarzenia – Kościół Charisma",
   "dayLayout": "columns",
   "events": [
-    {
-      "uid": "61ij8e1hc5gjeb9gc9h3eb9k74oj0b9pcorm8b9kccp6cdj4cgo36db574@google.com-2026-12-18T17:30:00.000Z",
-      "title": "Ewangelizacja Litewski ",
-      "location": "plac Litewski",
-      "description": "",
-      "allDay": false,
-      "start": "2026-12-18T17:30:00.000Z",
-      "end": "2026-12-18T19:30:00.000Z",
-      "dateLabel": "piątek, 18 grudnia",
-      "timeLabel": "18:30"
-    },
     {
       "uid": "2213phaibj18aeb13gqjovgnvk@google.com-2026-12-20T09:00:00.000Z",
       "title": "Nabożeństwo",
