@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T03:31:10.891Z",
+  "generatedAt": "2026-12-20T11:34:53.939Z",
   "timezone": "Europe/Warsaw",
   "daysAhead": 8,
   "windowStart": "2026-12-19T23:00:00.000Z",
@@ -7,17 +7,6 @@
   "title": "Wydarzenia – Kościół Charisma",
   "dayLayout": "columns",
   "events": [
-    {
-      "uid": "2213phaibj18aeb13gqjovgnvk@google.com-2026-12-20T09:00:00.000Z",
-      "title": "Nabożeństwo",
-      "location": "",
-      "description": "",
-      "allDay": false,
-      "start": "2026-12-20T09:00:00.000Z",
-      "end": "2026-12-20T11:00:00.000Z",
-      "dateLabel": "niedziela, 20 grudnia",
-      "timeLabel": "10:00"
-    },
     {
       "uid": "7hbaqti8if4cvotqubc9uitani@google.com-2026-12-23T18:00:00.000Z",
       "title": "Wstawiennicze",
