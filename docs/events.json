@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T18:37:06.639Z",
+  "generatedAt": "2026-12-24T01:07:18.822Z",
   "timezone": "Europe/Warsaw",
   "daysAhead": 8,
-  "windowStart": "2026-12-22T23:00:00.000Z",
-  "windowEnd": "2026-12-30T23:00:00.000Z",
+  "windowStart": "2026-12-23T23:00:00.000Z",
+  "windowEnd": "2026-12-31T23:00:00.000Z",
   "title": "Wydarzenia – Kościół Charisma",
   "dayLayout": "columns",
   "events": [
