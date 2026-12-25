@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T09:50:46.317Z",
+  "generatedAt": "2026-12-25T18:15:57.063Z",
   "timezone": "Europe/Warsaw",
   "daysAhead": 8,
   "windowStart": "2026-12-24T23:00:00.000Z",
@@ -7,17 +7,6 @@
   "title": "Wydarzenia – Kościół Charisma",
   "dayLayout": "columns",
   "events": [
-    {
-      "uid": "17d89ocp127sf8l593g89ssogt_R20260605T160000@google.com-2026-12-25T17:00:00.000Z",
-      "title": "Modlitwa kościoła",
-      "location": "",
-      "description": "",
-      "allDay": false,
-      "start": "2026-12-25T17:00:00.000Z",
-      "end": "2026-12-25T18:00:00.000Z",
-      "dateLabel": "piątek, 25 grudnia",
-      "timeLabel": "18:00"
-    },
     {
       "uid": "2213phaibj18aeb13gqjovgnvk@google.com-2026-12-27T09:00:00.000Z",
       "title": "Nabożeństwo",
