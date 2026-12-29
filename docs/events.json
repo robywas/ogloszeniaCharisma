@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T05:47:58.848Z",
+  "generatedAt": "2026-12-29T14:28:54.157Z",
   "timezone": "Europe/Warsaw",
   "daysAhead": 8,
   "windowStart": "2026-12-28T23:00:00.000Z",
@@ -19,17 +19,6 @@
       "timeLabel": "18:00"
     },
     {
-      "uid": "71i6ac9p6thm2bb5ccrj6b9k6grm4bb260sm6b9l6kqmae9lchi3ao9g60@google.com-2026-12-30T18:00:00.000Z",
-      "title": "Sylwester Kosciola",
-      "location": "",
-      "description": "",
-      "allDay": false,
-      "start": "2026-12-30T18:00:00.000Z",
-      "end": "2026-12-30T23:00:00.000Z",
-      "dateLabel": "środa, 30 grudnia",
-      "timeLabel": "19:00"
-    },
-    {
       "uid": "7hbaqti8if4cvotqubc9uitani@google.com-2026-12-30T18:00:00.000Z",
       "title": "Wstawiennicze",
       "location": "",
@@ -38,6 +27,17 @@
       "start": "2026-12-30T18:00:00.000Z",
       "end": "2026-12-30T19:00:00.000Z",
       "dateLabel": "środa, 30 grudnia",
+      "timeLabel": "19:00"
+    },
+    {
+      "uid": "71i6ac9p6thm2bb5ccrj6b9k6grm4bb260sm6b9l6kqmae9lchi3ao9g60@google.com-2026-12-31T18:00:00.000Z",
+      "title": "Sylwester Kościoła ",
+      "location": "",
+      "description": "",
+      "allDay": false,
+      "start": "2026-12-31T18:00:00.000Z",
+      "end": "2026-12-31T23:00:00.000Z",
+      "dateLabel": "czwartek, 31 grudnia",
       "timeLabel": "19:00"
     },
     {
