@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:37:06.983Z",
+  "generatedAt": "2026-12-30T21:01:09.988Z",
   "timezone": "Europe/Warsaw",
   "daysAhead": 8,
   "windowStart": "2026-12-29T23:00:00.000Z",
@@ -7,17 +7,6 @@
   "title": "Wydarzenia – Kościół Charisma",
   "dayLayout": "columns",
   "events": [
-    {
-      "uid": "7hbaqti8if4cvotqubc9uitani@google.com-2026-12-30T18:00:00.000Z",
-      "title": "Wstawiennicze",
-      "location": "",
-      "description": "",
-      "allDay": false,
-      "start": "2026-12-30T18:00:00.000Z",
-      "end": "2026-12-30T19:00:00.000Z",
-      "dateLabel": "środa, 30 grudnia",
-      "timeLabel": "19:00"
-    },
     {
       "uid": "71i6ac9p6thm2bb5ccrj6b9k6grm4bb260sm6b9l6kqmae9lchi3ao9g60@google.com-2026-12-31T18:00:00.000Z",
       "title": "Sylwester Kościoła ",
@@ -54,7 +43,7 @@
     {
       "uid": "68s3ad9n6pi64b9hc9imab9kchh3eb9oclgmcbb264s36pb56gp3geb5c8@google.com-2027-01-05T17:30:00.000Z",
       "title": "Gniazdo ",
-      "location": "male grupki - prowadzi Nadia Tkachuk",
+      "location": "",
       "description": "",
       "allDay": false,
       "start": "2027-01-05T17:30:00.000Z",
