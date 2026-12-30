@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T21:42:05.059Z",
+  "generatedAt": "2026-12-30T04:49:10.410Z",
   "timezone": "Europe/Warsaw",
   "daysAhead": 8,
-  "windowStart": "2026-12-28T23:00:00.000Z",
-  "windowEnd": "2027-01-05T23:00:00.000Z",
+  "windowStart": "2026-12-29T23:00:00.000Z",
+  "windowEnd": "2027-01-06T23:00:00.000Z",
   "title": "Wydarzenia – Kościół Charisma",
   "dayLayout": "columns",
   "events": [
@@ -61,6 +61,17 @@
       "end": "2027-01-05T19:30:00.000Z",
       "dateLabel": "wtorek, 5 stycznia",
       "timeLabel": "18:30"
+    },
+    {
+      "uid": "7hbaqti8if4cvotqubc9uitani@google.com-2027-01-06T18:00:00.000Z",
+      "title": "Wstawiennicze",
+      "location": "",
+      "description": "",
+      "allDay": false,
+      "start": "2027-01-06T18:00:00.000Z",
+      "end": "2027-01-06T19:00:00.000Z",
+      "dateLabel": "środa, 6 stycznia",
+      "timeLabel": "19:00"
     }
   ]
 }
