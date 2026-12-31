@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:51:08.940Z",
+  "generatedAt": "2026-12-31T21:10:57.117Z",
   "timezone": "Europe/Warsaw",
   "daysAhead": 8,
   "windowStart": "2026-12-30T23:00:00.000Z",
@@ -7,17 +7,6 @@
   "title": "Wydarzenia – Kościół Charisma",
   "dayLayout": "columns",
   "events": [
-    {
-      "uid": "71i6ac9p6thm2bb5ccrj6b9k6grm4bb260sm6b9l6kqmae9lchi3ao9g60@google.com-2026-12-31T18:00:00.000Z",
-      "title": "Sylwester Kościoła ",
-      "location": "",
-      "description": "",
-      "allDay": false,
-      "start": "2026-12-31T18:00:00.000Z",
-      "end": "2026-12-31T23:00:00.000Z",
-      "dateLabel": "czwartek, 31 grudnia",
-      "timeLabel": "19:00"
-    },
     {
       "uid": "17d89ocp127sf8l593g89ssogt_R20260605T160000@google.com-2027-01-01T17:00:00.000Z",
       "title": "Modlitwa kościoła",
