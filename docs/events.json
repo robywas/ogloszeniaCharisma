@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:27:19.159Z",
+  "generatedAt": "2027-01-01T21:33:26.680Z",
   "timezone": "Europe/Warsaw",
   "daysAhead": 8,
   "windowStart": "2026-12-31T23:00:00.000Z",
@@ -7,17 +7,6 @@
   "title": "Wydarzenia – Kościół Charisma",
   "dayLayout": "columns",
   "events": [
-    {
-      "uid": "17d89ocp127sf8l593g89ssogt_R20260605T160000@google.com-2027-01-01T17:00:00.000Z",
-      "title": "Modlitwa kościoła",
-      "location": "",
-      "description": "",
-      "allDay": false,
-      "start": "2027-01-01T17:00:00.000Z",
-      "end": "2027-01-01T18:00:00.000Z",
-      "dateLabel": "piątek, 1 stycznia",
-      "timeLabel": "18:00"
-    },
     {
       "uid": "2213phaibj18aeb13gqjovgnvk@google.com-2027-01-03T09:00:00.000Z",
       "title": "Nabożeństwo",
@@ -32,7 +21,7 @@
     {
       "uid": "68s3ad9n6pi64b9hc9imab9kchh3eb9oclgmcbb264s36pb56gp3geb5c8@google.com-2027-01-05T17:30:00.000Z",
       "title": "Gniazdo ",
-      "location": "",
+      "location": "male grupki - prowadzi Nadia Tkachuk",
       "description": "",
       "allDay": false,
       "start": "2027-01-05T17:30:00.000Z",
