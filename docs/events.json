@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T21:10:57.117Z",
+  "generatedAt": "2027-01-01T05:13:18.143Z",
   "timezone": "Europe/Warsaw",
   "daysAhead": 8,
-  "windowStart": "2026-12-30T23:00:00.000Z",
-  "windowEnd": "2027-01-07T23:00:00.000Z",
+  "windowStart": "2026-12-31T23:00:00.000Z",
+  "windowEnd": "2027-01-08T23:00:00.000Z",
   "title": "Wydarzenia – Kościół Charisma",
   "dayLayout": "columns",
   "events": [
@@ -50,6 +50,17 @@
       "end": "2027-01-06T19:00:00.000Z",
       "dateLabel": "środa, 6 stycznia",
       "timeLabel": "19:00"
+    },
+    {
+      "uid": "17d89ocp127sf8l593g89ssogt_R20260605T160000@google.com-2027-01-08T17:00:00.000Z",
+      "title": "Modlitwa kościoła",
+      "location": "",
+      "description": "",
+      "allDay": false,
+      "start": "2027-01-08T17:00:00.000Z",
+      "end": "2027-01-08T18:00:00.000Z",
+      "dateLabel": "piątek, 8 stycznia",
+      "timeLabel": "18:00"
     }
   ]
 }
